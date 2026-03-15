@@ -3,7 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/navbar/Navbar";
 
 export const metadata: Metadata = {
-  title: "Farizal Portfolio",
+  title: "Taufan Aminullah - Portofolio",
   description: "Portfolio Web Developer dan Peneliti Deep Learning",
 };
 

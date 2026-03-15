@@ -34,10 +34,10 @@ export default function CategoryDetailCTA({
             </Link>
 
             <Link
-              href="/about"
+              href="/#about"
               className="inline-flex rounded-xl border border-white/20 px-5 py-3 text-sm font-medium text-white transition hover:bg-white/10"
             >
-              Lihat About
+              Back to Home
             </Link>
           </div>
         </div>

@@ -15,7 +15,7 @@ export default function CategorySliderItem({
 }: CategorySliderItemProps) {
   return (
     <Link
-      href={`/./categories/${item.slug}`}
+      href={`/categories/${item.slug}`}
       onClick={onClick}
       className={`
         group relative block h-14 min-w-[170px] overflow-hidden rounded-xl

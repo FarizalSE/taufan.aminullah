@@ -22,7 +22,7 @@ export default function CategoryDetailGallery({
           {category.gallery.map((item) => (
             <div
               key={item.id}
-              className="overflow-hidden rounded-2xl border border-[var(--line-default)] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              className="overflow-hidden rounded-2xl border border-[var(--line-default)] bg-transparent shadow-sm transition hover:-translate-y-1 hover:shadow-md"
             >
               <div className="relative h-[240px] w-full">
                 <Image

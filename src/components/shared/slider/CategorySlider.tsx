@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { CategoryItem } from "@/data/categories";
 import CategorySliderItem from "./CategorySliderItem";
+import { ChevronDoubleRightIcon } from "@heroicons/react/24/outline";
 
 type CategorySliderProps = {
   items: CategoryItem[];
@@ -32,14 +33,14 @@ export default function CategorySlider({ items }: CategorySliderProps) {
           type="button"
           aria-label="Scroll left"
           onClick={() => scroll("left")}
-          className="hidden h-12 w-12 items-center justify-center rounded-full border border-[var(--line-default)] bg-white text-[var(--text-title)] shadow-sm transition hover:border-[var(--primary)] hover:text-[var(--primary)] md:inline-flex"
+          className="hidden h-12 w-12 items-center justify-center rounded-full border border-[var(--line-default)] text-[var(--text-title)] shadow-sm transition hover:border-[var(--primary)] hover:text-[var(--primary)] md:inline-flex"
         >
-          <span className="text-lg font-semibold">‹</span>
+           <ChevronDoubleRightIcon className="h-5 w-5 rotate-180" />    
         </button>
 
         <div
           ref={scrollRef}
-          className="no-scrollbar flex flex-1 gap-3 overflow-x-auto scroll-smooth py-1"
+          className="no-scrollbar flex flex-1 gap-3 overflow-x-auto scroll-smooth py-1 bg-tarnsparent"
         >
           {items.map((item) => (
             <CategorySliderItem
@@ -55,9 +56,9 @@ export default function CategorySlider({ items }: CategorySliderProps) {
           type="button"
           aria-label="Scroll right"
           onClick={() => scroll("right")}
-          className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-[var(--line-default)] bg-white text-[var(--text-title)] shadow-sm transition hover:border-[var(--primary)] hover:text-[var(--primary)]"
+          className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-[var(--line-default)] text-[var(--text-title)] shadow-sm transition hover:border-[var(--primary)] hover:text-[var(--primary)]"
         >
-          <span className="text-lg font-semibold">›</span>
+            <ChevronDoubleRightIcon className="h-5 w-5" />
         </button>
       </div>
     </div>

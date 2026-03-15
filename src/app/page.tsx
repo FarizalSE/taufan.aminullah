@@ -1,6 +1,8 @@
 import AboutSection from "@/components/sections/about/aboutSection";
 import HeroSection from "@/components/sections/home/heroSection";
 import CategorySliderSection from "@/components/sections/home/CategorySliderSection";
+import ProjectSection from "@/components/sections/projects/ProjcetSection";
+import ContactSection from "@/components/sections/contacts/ContactSection";
 export default function HomePage() {
   return (
     <main>
@@ -17,14 +19,14 @@ export default function HomePage() {
         id="projects"
         className="flex min-h-screen items-center justify-center px-6"
       >
-        <h2 className="text-3xl font-bold">Projects</h2>
+        <ProjectSection/>
       </section>
 
       <section
         id="contact"
         className="flex min-h-screen items-center justify-center px-6"
       >
-        <h2 className="text-3xl font-bold">Contact</h2>
+        <ContactSection/>
       </section>
     </main>
   );

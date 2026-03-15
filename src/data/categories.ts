@@ -52,7 +52,7 @@ export const categories: CategoryItem[] = [
     id: 2,
     title: "UI/UX",
     slug: "ui-ux",
-    image: "/images/categories/category-8.jpg",
+    image: "/assets/image.jpg",
     description: "Inspirasi desain antarmuka dan pengalaman pengguna.",
     longDescription:
       "UI/UX berfokus pada bagaimana sebuah produk digital terlihat, terasa, dan digunakan. Halaman ini dapat menampilkan showcase desain, komponen antarmuka, dan pendekatan pengalaman pengguna yang konsisten.",
@@ -84,7 +84,7 @@ export const categories: CategoryItem[] = [
     id: 3,
     title: "Graphic Design",
     slug: "graphic-design",
-    image: "/images/categories/category-4.jpg",
+    image: "/assets/image.jpg",
     description: "Eksplorasi karya desain grafis modern dan menarik.",
     longDescription:
       "Graphic Design menampilkan karya visual yang kuat dalam warna, layout, tipografi, dan komunikasi pesan. Halaman ini cocok untuk menampilkan poster, branding, hingga eksperimen visual secara elegan.",

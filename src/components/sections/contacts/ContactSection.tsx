@@ -1,3 +1,8 @@
+"use client";
+
+import { PhoneCall } from "lucide-react";
+import { FormEvent, useState } from "react";
+
 const contactItems = [
   {
     label: "Email",
@@ -32,6 +37,23 @@ const socialItems = [
 ];
 
 export default function ContactSection() {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+
+    const phoneNumber = "6282135413853"; // format internasional tanpa +
+    const text = `Halo, saya ${name}.
+Email: ${email}
+
+${message}`;
+
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+    window.open(whatsappUrl, "_blank");
+  };
+
   return (
     <section
       id="contact"
@@ -103,7 +125,7 @@ export default function ContactSection() {
               Kirim Pesan Singkat
             </h3>
 
-            <form className="mt-6 space-y-4">
+            <form className="mt-6 space-y-4" onSubmit={handleSubmit}>
               <div>
                 <label className="mb-2 block text-sm font-medium text-white/70">
                   Nama
@@ -111,7 +133,10 @@ export default function ContactSection() {
                 <input
                   type="text"
                   placeholder="Masukkan nama kamu"
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
                   className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-[var(--primary)]"
+                  required
                 />
               </div>
 
@@ -122,7 +147,10 @@ export default function ContactSection() {
                 <input
                   type="email"
                   placeholder="Masukkan email kamu"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
                   className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-[var(--primary)]"
+                  required
                 />
               </div>
 
@@ -133,15 +161,19 @@ export default function ContactSection() {
                 <textarea
                   rows={5}
                   placeholder="Tulis pesan kamu di sini..."
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
                   className="w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-[var(--primary)]"
+                  required
                 />
               </div>
 
               <button
                 type="submit"
-                className="inline-flex rounded-xl bg-[var(--primary)] px-5 py-3 text-sm font-medium text-[var(--primary-foreground)] transition hover:opacity-90"
+                className="inline-flex rounded-xl bg-[var(--primary)] px-5 py-3 text-sm font-medium text-[var(--primary-foreground)] transition hover:opacity-90 bg-gradient-to-r from-[var(--primary)] to-[var(--primary-dark)]"
               >
-                Kirim Pesan
+                <PhoneCall className="mr-2 h-4 w-4" />
+                Kirim ke WhatsApp
               </button>
             </form>
           </div>

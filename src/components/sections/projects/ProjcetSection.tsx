@@ -9,7 +9,7 @@ const projects = [
     category: "Photography",
     description:
       "Koleksi karya portrait dengan pendekatan visual yang fokus pada emosi, pencahayaan, dan karakter subjek.",
-    image: "/images/projects/project-1.jpg",
+    image: "/assets/image.jpg",
     tech: ["Lightroom", "Photoshop", "Creative Direction"],
     href: "/categories/photography",
   },
@@ -19,7 +19,7 @@ const projects = [
     category: "Design",
     description:
       "Eksplorasi tampilan antarmuka modern dengan pendekatan clean layout, hierarchy, dan pengalaman pengguna yang kuat.",
-    image: "/images/projects/project-2.jpg",
+    image: "/assets/image2.jpg",
     tech: ["Figma", "UI Design", "Prototype"],
     href: "/categories/ui-ux",
   },
@@ -29,7 +29,7 @@ const projects = [
     category: "Graphic Design",
     description:
       "Desain visual campaign untuk kebutuhan branding dengan fokus pada komunikasi pesan dan identitas visual.",
-    image: "/images/projects/project-3.jpg",
+    image: "/assets/image.jpg",
     tech: ["Branding", "Typography", "Layout"],
     href: "/categories/graphic-design",
   },

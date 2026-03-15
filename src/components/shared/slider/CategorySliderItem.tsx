@@ -1,20 +1,24 @@
 import Image from "next/image";
+import Link from "next/link";
 import { CategoryItem } from "@/data/categories";
 
 type CategorySliderItemProps = {
   item: CategoryItem;
   active?: boolean;
+  onClick?: () => void;
 };
 
 export default function CategorySliderItem({
   item,
   active = false,
+  onClick,
 }: CategorySliderItemProps) {
   return (
-    <button
-      type="button"
+    <Link
+      href={`/./categories/${item.slug}`}
+      onClick={onClick}
       className={`
-        group relative h-14 min-w-[170px] overflow-hidden rounded-xl
+        group relative block h-14 min-w-[170px] overflow-hidden rounded-xl
         border transition-all duration-300
         ${active ? "border-transparent ring-2 ring-[#2563eb]" : "border-black/10"}
       `}
@@ -41,6 +45,6 @@ export default function CategorySliderItem({
           {item.title}
         </span>
       </div>
-    </button>
+    </Link>
   );
 }
